@@ -1,3 +1,6 @@
-<h1>Hello</h1>
-
-<app-profile-card></app-profile-card>
+<div class="profile-card__wrapper">
+    @for(profile of profiles; track profile)
+    {
+        <app-profile-card></app-profile-card>
+    }
+</div>
